@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTV Gaming</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0b0b0b;
+color:white;
+}
+
+header{
+background:black;
+padding:20px;
+text-align:center;
+font-size:38px;
+font-weight:bold;
+letter-spacing:4px;
+border-bottom:2px solid #444;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+background:#111;
+}
+
+nav a{
+color:#bbb;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:white;
+}
+
+.hero{
+height:420px;
+background:url('https://images.unsplash.com/photo-1511512578047-dfb367046420') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-shadow:0 0 10px black;
+}
+
+.hero h1{
+font-size:55px;
+margin:0;
+}
+
+.hero p{
+font-size:20px;
+color:#ddd;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#00ffae;
+font-weight:bold;
+cursor:pointer;
+border-radius:6px;
+margin-top:15px;
+}
+
+section{
+padding:50px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.games{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#151515;
+border:1px solid #333;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #00ffae;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+padding:10px;
+}
+
+.news{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.news article{
+background:#161616;
+padding:20px;
+border-radius:10px;
+border:1px solid #333;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#000;
+color:#aaa;
+border-top:1px solid #333;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>GTV GAMING</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#games">Games</a>
+<a href="#news">News</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>Welcome to GTV Gaming</h1>
+<p>The Home of Gamers</p>
+<button onclick="alert('More games coming soon!')">Explore Games</button>
+</section>
+
+<section id="games">
+<h2>Popular Games</h2>
+
+<div class="games">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e">
+<h3>Action Gaming</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437d1">
+<h3>Racing Games</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598550880863-4e8aa3d0c6a8">
+<h3>Battle Royale</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580327332925-a10e6cb11baa">
+<h3>Open World Games</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f">
+<h3>Esports</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603481546579-65d935ba9cdd">
+<h3>PC Gaming</h3>
+</div>
+
+</div>
+</section>
+
+<section id="news">
+<h2>Gaming News</h2>
+
+<div class="news">
+
+<article>
+<h3>New Games Released</h3>
+<p>2026 is bringing many new action and open world games to PC and consoles.</p>
+</article>
+
+<article>
+<h3>Esports Growing Fast</h3>
+<p>Competitive gaming tournaments are now watched by millions worldwide.</p>
+</article>
+
+<article>
+<h3>Next Gen Graphics</h3>
+<p>Game developers are using new technology to make ultra realistic games.</p>
+</article>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact GTV Gaming</h2>
+
+<center>
+<p>Email: gtvgaming@email.com</p>
+<p>YouTube: GTV Gaming Channel</p>
+<p>Instagram: @gtvgaming</p>
+</center>
+
+</section>
+
+<footer>
+© 2026 GTV Gaming | Built for Gamers
+</footer>
+
+</body>
+</html>
